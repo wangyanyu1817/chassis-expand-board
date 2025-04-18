@@ -1,0 +1,255 @@
+(footprint "L_CommonModeChoke_TDK_ACT45B-101-2P-TL003"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "TDK ACM2520 common-mode filter, SMD, 2x2.5mm, height 1.2mm https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_signal_acm2520_en.pdf")
+	(tags "ACM2520 common-mode filter 4 pin")
+	(property "Reference" "FL4"
+		(at -0.0075 -3.08 0)
+		(layer "F.SilkS")
+		(uuid "badce6e8-c3f6-4744-af41-65747098cb33")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Choke_TDK_B82789C104N2"
+		(at 0 2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "48032eef-3c38-439a-8ca6-dc80ce3eda7b")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(property "Footprint" "Inductor_SMD:L_CommonModeChoke_TDK_ACT45B-101-2P-TL003"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "21d324ab-2ed1-474b-a999-75ab42e1b81d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20161123/1479873126504.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b83c8959-19ed-45c6-9db8-7606437d9e67")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Common mode choke, 150mA, 125VAC, 100uH, 2Ω"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ffeacc7e-e569-4bd4-bdab-192947b3c26c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.1 -1.8125)
+		(end -3.1 -1.1875)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c6ba2400-9486-4f79-ae2b-ad1084f846ad")
+	)
+	(fp_line
+		(start -3.1 -1.8125)
+		(end -0.025 -1.8125)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "282380b4-eac7-4710-9f5f-8803444d96b5")
+	)
+	(fp_line
+		(start -1.6 1.7)
+		(end 1.5 1.7)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "25a87706-915b-4ad0-b6b6-9af5b68a14d7")
+	)
+	(fp_line
+		(start -3.3 -2)
+		(end 3.1 -2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c72436d6-293d-44d2-8ee1-ce0fe9946947")
+	)
+	(fp_line
+		(start -3.3 1.9)
+		(end -3.3 -2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ac9fcef2-be6c-4535-b2fb-c7018a7c39c7")
+	)
+	(fp_line
+		(start 3.1 -2)
+		(end 3.1 1.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c3b719b1-3774-43d8-895a-53f3c6f62af7")
+	)
+	(fp_line
+		(start 3.1 1.9)
+		(end -3.3 1.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "018c5048-75b7-4e4c-9ac1-656c16665439")
+	)
+	(fp_line
+		(start -1.25 0)
+		(end -1.25 -0.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0ae77f33-7ea6-4dad-b7da-8e692c356540")
+	)
+	(fp_line
+		(start -1.25 1)
+		(end -1.25 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ff5bc236-ec7f-4b0c-9169-d3f3ee671b76")
+	)
+	(fp_line
+		(start -0.75 -1)
+		(end -1.25 -0.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "5d32a99f-29cd-48d2-b442-55ad9a1e89bf")
+	)
+	(fp_line
+		(start -0.75 -1)
+		(end 1.25 -1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f970b234-ef5f-4fc3-94e5-680c0472dd3b")
+	)
+	(fp_line
+		(start 1.25 -1)
+		(end 1.25 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "bc104aff-aa17-47ac-8953-838a1b39d132")
+	)
+	(fp_line
+		(start 1.25 1)
+		(end -1.25 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "8632b3f0-6287-4df0-9370-7766d386d57a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "879e245e-9d81-4ac6-9d4e-fb35e118e06a")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.275 -1.25)
+		(size 1.35 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "d5c19ba8-ab74-48a7-b7bc-e757e9198dfd")
+	)
+	(pad "2" smd roundrect
+		(at -2.275 1.25)
+		(size 1.35 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "e2050f4f-a14a-4372-ac1e-53727cc78444")
+	)
+	(pad "3" smd roundrect
+		(at 2.275 1.25)
+		(size 1.35 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "f06ce4a6-7cdb-4a70-9fbc-fd653984b860")
+	)
+	(pad "4" smd roundrect
+		(at 2.275 -1.25)
+		(size 1.35 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "6a89f24e-79dd-489d-9c47-8505ed46167a")
+	)
+	(model "${KICAD8_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_CommonModeChoke_TDK_ACM2520-2P.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
